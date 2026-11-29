@@ -18,3 +18,7 @@ _telemetry(T)
 # optional rewarded video ads (Google AdMob) since 2026-11-02, app 1.0.6 (see i18n_ads.py)
 from i18n_ads import apply as _ads
 _ads(T)
+# app 1.0.11: privacy policy for iPhone/iPad AND Android (personalised ads on Android, interstitial, streak videos,
+# reminders, Google Play purchases and Play Games, photo saving and stickers), effective 30 November 2026 (see i18n_v111.py)
+from i18n_v111 import apply as _v111
+_v111(T)
