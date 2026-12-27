@@ -22,3 +22,6 @@ _ads(T)
 # reminders, Google Play purchases and Play Games, photo saving and stickers), effective 30 November 2026 (see i18n_v111.py)
 from i18n_v111 import apply as _v111
 _v111(T)
+# app 1.2: Plus as a one-time purchase, no new yearly subscriptions (see i18n_v120.py)
+from i18n_v120 import apply as _v120
+_v120(T)
